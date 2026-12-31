@@ -10,11 +10,11 @@ window.SMARTSHIELD_CONFIG = {
   PHONE_TEL: "+923126137753",
   /* Social links — update in one place. Empty string = link to be added. */
   SOCIAL_LINKS: {
-    facebook: "",
+    facebook: "https://www.facebook.com/smartshieldsecurity5/",
     instagram: "",
     tiktok: "",
-    youtube: "",
-    linkedin: "",
+    youtube: "https://www.youtube.com/@smartshieldsecurity1",
+    linkedin: "https://www.linkedin.com/in/smartshield-security-a5a905459/", pinterest: "https://www.pinterest.com/smartshieldsecurity1/",
     whatsapp: "https://wa.me/923126137753"
   },
   /* Demo camera unit prices (PKR per camera) */
