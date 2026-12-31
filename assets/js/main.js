@@ -38,7 +38,7 @@
       var text = "Hello SmartShield Security!\n\nI would like to enquire about your CCTV services.\n\nName: " + (name || "Not provided") +
         "\nPhone: " + phone + "\nService: " + service + "\nArea: " + (area || "Lahore") +
         "\n\nMessage:\n" + (msg || "Please contact me with details.");
-      window.open("https://wa.me/923059502580?text=" + encodeURIComponent(text), "_blank");
+      window.open("https://wa.me/923126137753?text=" + encodeURIComponent(text), "_blank");
     });
   }
   /* Sticky WhatsApp pill: hide it while the footer / final CTA is on screen

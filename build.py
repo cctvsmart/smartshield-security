@@ -3,7 +3,7 @@
 import os, json
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://mananwattoo61-cell.github.io/smartshield-security"
-PHONE = "03059502580"; WA = "https://wa.me/923059502580"
+PHONE = "03126137753"; WA = "https://wa.me/923126137753"
 
 def head(title, desc, canon, prefix, extra=""):
     return f"""<!DOCTYPE html>
@@ -17,7 +17,7 @@ def head(title, desc, canon, prefix, extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/css/style.css">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":["Organization","LocalBusiness"],"name":"SmartShield Security","url":"{BASE}/","telephone":"+92-305-9502580","priceRange":"PKR 12,500 - 155,500","areaServed":["Lahore, Pakistan","DHA Lahore","Gulberg","Johar Town","Model Town","Wapda Town","Bahria Town Lahore","Allama Iqbal Town","Lahore Cantonment","Township, Lahore"],"description":"CCTV camera installation and complete security solutions in Lahore, Pakistan."}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":["Organization","LocalBusiness"],"name":"SmartShield Security","url":"{BASE}/","telephone":"+92-312-6137753","priceRange":"PKR 12,500 - 155,500","areaServed":["Lahore, Pakistan","DHA Lahore","Gulberg","Johar Town","Model Town","Wapda Town","Bahria Town Lahore","Allama Iqbal Town","Lahore Cantonment","Township, Lahore"],"description":"CCTV camera installation and complete security solutions in Lahore, Pakistan."}}</script>
 {extra}</head><body>
 """
 
@@ -27,7 +27,7 @@ NAV = [
 ]
 def header(prefix, active=""):
     links = "".join(f'<a href="{prefix}{u}" class="{"active" if a==active else ""}">{a}</a>' for a, u in NAV)
-    return f"""<div class="topbar"><div class="container topbar-inner"><span>SmartShield Security &mdash; CCTV Installation in Lahore, Pakistan</span><span class="topbar-right"><a href="tel:+923059502580">Call {PHONE}</a><a href="{WA}" target="_blank" rel="noopener">WhatsApp +92 305 9502580</a><span>WhatsApp Anytime</span></span></div></div>
+    return f"""<div class="topbar"><div class="container topbar-inner"><span>SmartShield Security &mdash; CCTV Installation in Lahore, Pakistan</span><span class="topbar-right"><a href="tel:+923126137753">Call {PHONE}</a><a href="{WA}" target="_blank" rel="noopener">WhatsApp +92 312 6137753</a><span>WhatsApp Anytime</span></span></div></div>
 <header class="site-header"><div class="container header-inner">
 <a class="logo" href="{prefix}index.html"><img src="{prefix}assets/images/logo.svg" alt="SmartShield Security logo" width="40" height="40"><span>SmartShield<small>Security</small></span></a>
 <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
@@ -42,7 +42,7 @@ def footer(prefix):
 <p style="margin-top:14px">SmartShield Security provides CCTV camera installation and complete security solutions in Lahore, Pakistan — modern cameras, professional installation, and reliable technical support.</p></div>
 <div><h4>Quick Links</h4><p><a href="{prefix}index.html">Home</a><br><a href="{prefix}about/index.html">About Us</a><br><a href="{prefix}packages/index.html">CCTV Packages</a><br><a href="{prefix}products/index.html">CCTV Products</a><br><a href="{prefix}calculator/index.html">Smart Calculator</a><br><a href="{prefix}blog/index.html">Blog</a><br><a href="{prefix}projects/index.html">Projects</a><br><a href="{prefix}social-media/index.html">Social Media</a><br><a href="{prefix}contact/index.html">Contact Us</a></p></div>
 <div><h4>Services</h4><p><a href="{prefix}services/cctv-installation/index.html">CCTV Installation</a><br><a href="{prefix}services/home-security/index.html">Home CCTV Security</a><br><a href="{prefix}services/office-security/index.html">Office Security</a><br><a href="{prefix}services/ip-camera-installation/index.html">IP Cameras</a><br><a href="{prefix}services/dvr-nvr-installation/index.html">DVR &amp; NVR</a><br><a href="{prefix}services/cctv-repair/index.html">CCTV Repair</a></p></div>
-<div><h4>Contact</h4><p>Phone: <a href="tel:+923059502580">{PHONE}</a><br>WhatsApp: <a href="{WA}" target="_blank" rel="noopener">+92 305 9502580</a><br>Service area: Lahore, Pakistan<br><a href="{prefix}privacy-policy/index.html">Privacy Policy</a><br><a href="{prefix}terms/index.html">Terms &amp; Conditions</a></p></div>
+<div><h4>Contact</h4><p>Phone: <a href="tel:+923126137753">{PHONE}</a><br>WhatsApp: <a href="{WA}" target="_blank" rel="noopener">+92 312 6137753</a><br>Service area: Lahore, Pakistan<br><a href="{prefix}privacy-policy/index.html">Privacy Policy</a><br><a href="{prefix}terms/index.html">Terms &amp; Conditions</a></p></div>
 </div><div class="footer-bottom">&copy; <span id="year">2026</span> SmartShield Security. All rights reserved. CCTV camera installation &amp; security solutions in Lahore, Pakistan.</div></div></footer>
 <div class="sticky-cta" id="sticky-cta"><a href="{WA}" target="_blank" rel="noopener">WhatsApp Us</a></div>
 <script src="{prefix}assets/js/pricing-config.js"></script><script src="{prefix}assets/js/main.js"></script>
@@ -261,7 +261,7 @@ def service_page(slug, title, desc, h1, img, intro, benefits, steps):
       "remote-monitoring": [("Wireless Camera Price Guide", "../../blog/wireless-cctv-camera-price-guide/index.html"), ("IP Camera Prices Guide", "../../blog/ip-camera-prices-guide/index.html"), ("Home Security Camera Installation", "../../blog/home-security-camera-installation/index.html")],
     }
     guides = "".join(f'<li><a href="{u}">{t}</a></li>' for t, u in guides_map.get(slug, guides_map["cctv-installation"]))
-    extra = f"""<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Service","name":"{h1}","provider":{{"@type":"LocalBusiness","name":"SmartShield Security","telephone":"+92-305-9502580"}},"areaServed":"Lahore, Pakistan"}}</script>
+    extra = f"""<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Service","name":"{h1}","provider":{{"@type":"LocalBusiness","name":"SmartShield Security","telephone":"+92-312-6137753"}},"areaServed":"Lahore, Pakistan"}}</script>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"Home","item":"{BASE}/"}},{{"@type":"ListItem","position":2,"name":"Services","item":"{BASE}/services/cctv-installation/"}},{{"@type":"ListItem","position":3,"name":"{h1}","item":"{canon}"}}]}}</script>"""
     body = f"""
 <main><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> &rsaquo; <a href="../cctv-installation/index.html">Services</a> &rsaquo; {h1}</nav></div>
@@ -325,16 +325,16 @@ def build_all():
 <div class="card"><h3>TikTok</h3><p>Social profile link to be added.</p><a href="#" data-social="tiktok" class="btn btn-outline">TikTok</a></div>
 <div class="card"><h3>YouTube</h3><p>Social profile link to be added.</p><a href="#" data-social="youtube" class="btn btn-outline">YouTube</a></div>
 <div class="card"><h3>LinkedIn</h3><p>Social profile link to be added.</p><a href="#" data-social="linkedin" class="btn btn-outline">LinkedIn</a></div>
-<div class="card"><h3>WhatsApp</h3><p>Chat with us directly on WhatsApp.</p><a href="https://wa.me/923059502580" target="_blank" rel="noopener" class="btn wa-btn">WhatsApp</a></div>
+<div class="card"><h3>WhatsApp</h3><p>Chat with us directly on WhatsApp.</p><a href="https://wa.me/923126137753" target="_blank" rel="noopener" class="btn wa-btn">WhatsApp</a></div>
 </div><p style="margin-top:16px">All social links are managed from one configuration file (SOCIAL_LINKS in assets/js/pricing-config.js) and can be updated by the business owner.</p>""", "../", [("Home", "../index.html"), ("Social Media", "../social-media/index.html")]))
     # Contact
     write("contact/index.html", simple_page("contact/index.html",
       "Contact SmartShield Security | CCTV Installation Lahore",
-      "Contact SmartShield Security in Lahore: call 03059502580 or WhatsApp +92 305 9502580 for CCTV installation and security solutions. Get a free consultation.",
+      "Contact SmartShield Security in Lahore: call 03126137753 or WhatsApp +92 312 6137753 for CCTV installation and security solutions. Get a free consultation.",
       BASE + "/contact/", "Contact SmartShield Security",
       """<p class="lead">SmartShield Security — CCTV Camera Installation &amp; Security Solutions, Lahore, Pakistan.</p>
-<div class="grid grid-2"><div class="card"><h3>Call or WhatsApp</h3><p>Phone: <a href="tel:+923059502580">03059502580</a><br>WhatsApp: <a href="https://wa.me/923059502580" target="_blank" rel="noopener">+92 305 9502580</a></p>
-<p><a class="btn btn-primary" href="tel:+923059502580">Call Now</a> <a class="btn wa-btn" href="https://wa.me/923059502580" target="_blank" rel="noopener">WhatsApp Us</a></p></div>
+<div class="grid grid-2"><div class="card"><h3>Call or WhatsApp</h3><p>Phone: <a href="tel:+923126137753">03126137753</a><br>WhatsApp: <a href="https://wa.me/923126137753" target="_blank" rel="noopener">+92 312 6137753</a></p>
+<p><a class="btn btn-primary" href="tel:+923126137753">Call Now</a> <a class="btn wa-btn" href="https://wa.me/923126137753" target="_blank" rel="noopener">WhatsApp Us</a></p></div>
 <div class="map-placeholder"><p><strong>Map placeholder</strong><br>Verified business location / Maps link to be added.<br>No office address is published.</p></div></div>
 <h2 style="margin-top:32px">Send an Enquiry</h2>
 <p>This form sends your enquiry via WhatsApp — no email backend is connected, so nothing is submitted to a server.</p>
@@ -354,7 +354,7 @@ def build_all():
 <h2>Information You Share</h2><p>When you use the calculator or contact form, you may share your name, phone number, area and property details. That information is used only to prepare a quotation and contact you about your enquiry.</p>
 <h2>WhatsApp</h2><p>Enquiries and calculator results are shared by you through WhatsApp. Once you send a WhatsApp message, WhatsApp's own privacy terms also apply.</p>
 <h2>What We Do Not Do</h2><p>We do not sell your contact details, and we do not use tracking that identifies you personally beyond normal website analytics, if any are added in future.</p>
-<p>Contact us on <a href="tel:+923059502580">03059502580</a> with any privacy question.</p>""", "../", [("Home", "../index.html"), ("Privacy Policy", "../privacy-policy/index.html")]))
+<p>Contact us on <a href="tel:+923126137753">03126137753</a> with any privacy question.</p>""", "../", [("Home", "../index.html"), ("Privacy Policy", "../privacy-policy/index.html")]))
     write("terms/index.html", simple_page("terms/index.html",
       "Terms & Conditions | SmartShield Security Lahore Lahore",
       "Terms and conditions for SmartShield Security CCTV services in Lahore: estimates, services, warranties and how to contact us. Read before using our services.",
@@ -362,16 +362,16 @@ def build_all():
       """<p>These terms apply to CCTV and security services provided by SmartShield Security in Lahore, Pakistan.</p>
 <h2>Estimates</h2><p>Calculator results are preliminary estimates based on demo rates, not final quotations. Final pricing depends on site inspection, cable length, equipment availability and installation requirements.</p>
 <h2>Services</h2><p>Services are provided as agreed in the package proposal. Equipment features, including AI detection, depend on the compatibility of the camera and recorder supplied.</p>
-<h2>Contact</h2><p>For questions about these terms, contact SmartShield Security on <a href="tel:+923059502580">03059502580</a> or via <a href="https://wa.me/923059502580">WhatsApp</a>.</p>""", "../", [("Home", "../index.html"), ("Terms & Conditions", "../terms/index.html")]))
+<h2>Contact</h2><p>For questions about these terms, contact SmartShield Security on <a href="tel:+923126137753">03126137753</a> or via <a href="https://wa.me/923126137753">WhatsApp</a>.</p>""", "../", [("Home", "../index.html"), ("Terms & Conditions", "../terms/index.html")]))
     # 404
-    write("404.html", head("Page Not Found | SmartShield Security Lahore Lahore", "The page you are looking for does not exist. Return to the SmartShield Security homepage or build your CCTV package in Lahore. Or call 03059502580.", BASE + "/404.html", "") + header("") + '<main><section class="section"><div class="container" style="text-align:center"><h1>Page Not Found</h1><p>Sorry — that page does not exist or has moved.</p><div class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="index.html">Go to Homepage</a><a class="btn btn-outline" href="calculator/index.html">Smart Calculator</a></div></div></section></main>' + footer(""))
+    write("404.html", head("Page Not Found | SmartShield Security Lahore Lahore", "The page you are looking for does not exist. Return to the SmartShield Security homepage or build your CCTV package in Lahore. Or call 03126137753.", BASE + "/404.html", "") + header("") + '<main><section class="section"><div class="container" style="text-align:center"><h1>Page Not Found</h1><p>Sorry — that page does not exist or has moved.</p><div class="btn-row" style="justify-content:center"><a class="btn btn-primary" href="index.html">Go to Homepage</a><a class="btn btn-outline" href="calculator/index.html">Smart Calculator</a></div></div></section></main>' + footer(""))
     # robots, sitemap, readme, nojekyll
     write("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + BASE + "/sitemap.xml\n")
     urls = ["", "about/", "calculator/", "projects/", "social-media/", "contact/", "privacy-policy/", "terms/"] + [f"services/{s}/" for s, *_ in SERVICES]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f'  <url><loc>{BASE}/{u}</loc><lastmod>2026-11-11</lastmod></url>\n' for u in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
     write(".nojekyll", "")
-    write("README.md", "# SmartShield Security\n\nCCTV camera installation & complete security solutions — Lahore, Pakistan.\n\nPhone: 03059502580 | WhatsApp: +92 305 9502580\n\n## Hosting\nStatic site for GitHub Pages. Base URL: https://mananwattoo61-cell.github.io/smartshield-security/\n\n## Pricing\nCalculator prices are DEMO rates in `assets/js/pricing-config.js` (`DEMO_MODE: true`).\nUpdate them before publishing real prices. The result screen always states that\nthe figure is a preliminary estimate, not a final quotation.\n\n## Social links\nEdit `SOCIAL_LINKS` in `assets/js/pricing-config.js`. Empty = link to be added.\n\n## Local test\n`python3 -m http.server 8000` from this folder, then open http://localhost:8000/\n")
+    write("README.md", "# SmartShield Security\n\nCCTV camera installation & complete security solutions — Lahore, Pakistan.\n\nPhone: 03126137753 | WhatsApp: +92 312 6137753\n\n## Hosting\nStatic site for GitHub Pages. Base URL: https://mananwattoo61-cell.github.io/smartshield-security/\n\n## Pricing\nCalculator prices are DEMO rates in `assets/js/pricing-config.js` (`DEMO_MODE: true`).\nUpdate them before publishing real prices. The result screen always states that\nthe figure is a preliminary estimate, not a final quotation.\n\n## Social links\nEdit `SOCIAL_LINKS` in `assets/js/pricing-config.js`. Empty = link to be added.\n\n## Local test\n`python3 -m http.server 8000` from this folder, then open http://localhost:8000/\n")
 
 
 # ---------- CALCULATOR PAGE (appended) ----------

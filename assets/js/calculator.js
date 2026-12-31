@@ -161,7 +161,7 @@
       "Thank you.",
       "SmartShield Security Customer."
     ];
-    window.open("https://wa.me/923059502580?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+    window.open("https://wa.me/923126137753?text=" + encodeURIComponent(lines.join("\n")), "_blank");
   });
   show(0);
 })();

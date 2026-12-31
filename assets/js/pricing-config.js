@@ -5,9 +5,9 @@
 window.SMARTSHIELD_CONFIG = {
   DEMO_MODE: true,
   CURRENCY: "PKR",
-  WHATSAPP_NUMBER: "923059502580",
-  PHONE_DISPLAY: "03059502580",
-  PHONE_TEL: "+923059502580",
+  WHATSAPP_NUMBER: "923126137753",
+  PHONE_DISPLAY: "03126137753",
+  PHONE_TEL: "+923126137753",
   /* Social links — update in one place. Empty string = link to be added. */
   SOCIAL_LINKS: {
     facebook: "",
@@ -15,7 +15,7 @@ window.SMARTSHIELD_CONFIG = {
     tiktok: "",
     youtube: "",
     linkedin: "",
-    whatsapp: "https://wa.me/923059502580"
+    whatsapp: "https://wa.me/923126137753"
   },
   /* Demo camera unit prices (PKR per camera) */
   CAMERA_PRICES: {

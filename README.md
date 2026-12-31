@@ -2,7 +2,7 @@
 
 CCTV camera installation & complete security solutions — Lahore, Pakistan.
 
-Phone: 03059502580 | WhatsApp: +92 305 9502580
+Phone: 03126137753 | WhatsApp: +92 312 6137753
 
 ## Hosting
 Static site for GitHub Pages. Base URL: https://mananwattoo61-cell.github.io/smartshield-security/

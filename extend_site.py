@@ -57,7 +57,7 @@ def pkg_card(name, res, price, features, prefix="", upgrades=None):
             f'<div class="pkg-body"><div class="pkg-price">Rs {price}<small>one-time package price</small></div>'
             f'<ul class="checklist">{feats}</ul>{up}'
             f'<div class="btn-row"><a class="btn btn-primary" href="{prefix}calculator/index.html">Get an Estimate</a>'
-            f'<a class="btn wa-btn" href="https://wa.me/923059502580" target="_blank" rel="noopener">WhatsApp Us</a></div></div></article>' + _schema)
+            f'<a class="btn wa-btn" href="https://wa.me/923126137753" target="_blank" rel="noopener">WhatsApp Us</a></div></div></article>' + _schema)
 
 # Exact packages, as published (prices + features). Descriptions rewritten; numbers kept.
 HOME_PKGS = [
@@ -177,7 +177,7 @@ def new_home():
 <p class="sub">Professional installation, honest advice and reliable support — for homes, offices and shops</p>
 <p>SmartShield Security installs complete CCTV and security systems across Lahore. Every installation is planned around your property's layout and your security needs — not a fixed box package.</p>
 <div class="btn-row"><a class="btn btn-primary" href="contact/index.html">Get Free Security Consultation</a><a class="btn btn-ghost-light" href="calculator/index.html">Calculate Your CCTV Budget</a></div>
-<div class="hero-badges"><span>Lahore, Pakistan</span><span>Phone 03059502580</span><span>WhatsApp Anytime</span></div>
+<div class="hero-badges"><span>Lahore, Pakistan</span><span>Phone 03126137753</span><span>WhatsApp Anytime</span></div>
 </div><figure class="hero-visual"><img src="{_hero_src}" alt="Professional technician installing a CCTV security camera on a modern home in Lahore" width="900" height="600"><figcaption>Professional CCTV installation by SmartShield Security, Lahore.</figcaption></figure></div></section>
 
 <section class="trust-strip"><div class="container trust-strip-inner">
@@ -294,11 +294,11 @@ def new_home():
 <div class="grid grid-2" style="margin-top:24px;align-items:start">
 <div>
 <p class="lead">Tell us about your property and we will help you choose the right CCTV setup for it.</p>
-<div class="btn-row"><a class="btn btn-primary" href="tel:+923059502580">Call 03059502580</a><a class="btn wa-btn" href="{WA}" target="_blank" rel="noopener">WhatsApp Us</a></div>
+<div class="btn-row"><a class="btn btn-primary" href="tel:+923126137753">Call 03126137753</a><a class="btn wa-btn" href="{WA}" target="_blank" rel="noopener">WhatsApp Us</a></div>
 </div>
 <div class="card">
 <h3>Contact Information</h3>
-<p>Phone: <a href="tel:+923059502580">03059502580</a><br>WhatsApp: <a href="{WA}" target="_blank" rel="noopener">+92 305 9502580</a><br>Serving all of Lahore, Pakistan — WhatsApp anytime.</p>
+<p>Phone: <a href="tel:+923126137753">03126137753</a><br>WhatsApp: <a href="{WA}" target="_blank" rel="noopener">+92 312 6137753</a><br>Serving all of Lahore, Pakistan — WhatsApp anytime.</p>
 <p><a href="calculator/index.html">Build your CCTV package in the Smart Calculator &rsaquo;</a></p>
 </div>
 </div></div></section>
@@ -441,7 +441,7 @@ NEW_PAGES.append(pricing_page("wireless-cctv-camera-price-in-lahore",
 def topic_page(slug, title, desc, h1, intro, sections, faqs, img=None, img_alt=""):
     secs = "".join(f"<h2>{h}</h2>{b}" for h, b in sections)
     inner = f"""<p class="lead">{intro}</p>{secs}
-<p style="margin-top:20px">Get a preliminary estimate in the <a href="CALCPREFIXcalculator/index.html">Smart Calculator</a>, or <a href="CALCPREFIXcontact/index.html">contact SmartShield Security</a> on <a href="tel:+923059502580">03059502580</a> or <a href="https://wa.me/923059502580" target="_blank" rel="noopener">WhatsApp</a>.</p>"""
+<p style="margin-top:20px">Get a preliminary estimate in the <a href="CALCPREFIXcalculator/index.html">Smart Calculator</a>, or <a href="CALCPREFIXcontact/index.html">contact SmartShield Security</a> on <a href="tel:+923126137753">03126137753</a> or <a href="https://wa.me/923126137753" target="_blank" rel="noopener">WhatsApp</a>.</p>"""
     inner += related_block(TOPIC_RELATED.get(slug, DEFAULT_RELATED))
     return (f"{slug}/index.html", title, desc, h1, "../", inner, faqs,
             [("Home", "../index.html"), (h1, f"../{slug}/index.html")], img, img_alt)
@@ -570,7 +570,7 @@ def area_page(slug, area, title, desc, h1, intro, focus, faqs):
     inner = f"""<p class="lead">{intro}</p>
 <h2>What We Install in {area}</h2><ul class="checklist">{''.join(f'<li>{f}</li>' for f in focus)}</ul>
 <h2>How It Works in {area}</h2><p>Share your property details by phone or WhatsApp, or use the <a href="CALCPREFIXcalculator/index.html">Smart Calculator</a> for a preliminary estimate. We assess coverage needs, recommend camera positions and equipment, and confirm a final quotation after a site assessment. Installation is scheduled at a time that suits you, and mobile viewing is configured on your phone before handover.</p>
-<p><strong>Note:</strong> SmartShield Security does not operate a public office in {area} — visits are arranged by appointment. Contact us on <a href="tel:+923059502580">03059502580</a> or <a href="https://wa.me/923059502580" target="_blank" rel="noopener">WhatsApp</a> to book a visit.</p>
+<p><strong>Note:</strong> SmartShield Security does not operate a public office in {area} — visits are arranged by appointment. Contact us on <a href="tel:+923126137753">03126137753</a> or <a href="https://wa.me/923126137753" target="_blank" rel="noopener">WhatsApp</a> to book a visit.</p>
 <p>Also serving: <a href="CALCPREFIXcctv-camera-installation-in-lahore/index.html">CCTV installation across Lahore</a></p>"""
     _areas = [("DHA Lahore", "CALCPREFIXcctv-camera-installation-in-dha-lahore/index.html"), ("Gulberg", "CALCPREFIXcctv-camera-installation-in-gulberg/index.html"), ("Johar Town", "CALCPREFIXcctv-camera-installation-in-johar-town/index.html"), ("Allama Iqbal Town", "CALCPREFIXcctv-camera-installation-in-allama-iqbal-town/index.html")]
     inner += related_block([a for a in _areas if a[1] != f"CALCPREFIX{slug}/index.html"] + [("CCTV Installation Across Lahore", "CALCPREFIXcctv-camera-installation-in-lahore/index.html"), ("Smart Calculator", "CALCPREFIXcalculator/index.html")])
@@ -628,7 +628,7 @@ PRICENOTE
 <p class="note" style="margin-top:16px">The 8-camera 4K package lists both a 500GB and a 2TB hard disk, as published. Your final storage is confirmed in the package proposal.</p>
 <h2 style="margin-top:32px">How to Choose a Package</h2>
 <ul class="checklist"><li><strong>2MP</strong> — best value for homes and small shops; clear Full HD video.</li><li><strong>5MP</strong> — more detail for entrances, parking and shop floors.</li><li><strong>4K / 8MP</strong> — finest detail for large properties and high-security entrances.</li><li><strong>IP</strong> — highest flexibility and resolution, for properties that need a network system.</li><li><strong>Wireless</strong> — fastest installation where cabling is difficult, provided Wi-Fi is strong.</li></ul>
-<p>Not sure which package fits? <a href="CALCPREFIXcalculator/index.html">Build your package in the Smart Calculator</a> or call <a href="tel:+923059502580">03059502580</a> / <a href="https://wa.me/923059502580" target="_blank" rel="noopener">WhatsApp +92 305 9502580</a>.</p>""" + related_block([("Smart Calculator", "CALCPREFIXcalculator/index.html"), ("2MP Camera Prices", "CALCPREFIX2mp-cctv-camera-price-in-lahore/index.html"), ("5MP Camera Packages", "CALCPREFIX5mp-cctv-camera-packages/index.html"), ("4K Camera Prices", "CALCPREFIX4k-cctv-cameras-price-in-pakistan/index.html")]),
+<p>Not sure which package fits? <a href="CALCPREFIXcalculator/index.html">Build your package in the Smart Calculator</a> or call <a href="tel:+923126137753">03126137753</a> / <a href="https://wa.me/923126137753" target="_blank" rel="noopener">WhatsApp +92 312 6137753</a>.</p>""" + related_block([("Smart Calculator", "CALCPREFIXcalculator/index.html"), ("2MP Camera Prices", "CALCPREFIX2mp-cctv-camera-price-in-lahore/index.html"), ("5MP Camera Packages", "CALCPREFIX5mp-cctv-camera-packages/index.html"), ("4K Camera Prices", "CALCPREFIX4k-cctv-cameras-price-in-pakistan/index.html")]),
  [("How much does a CCTV package cost in Lahore?", "Our 4-camera home packages start at Rs 40,500 for the 2MP package, Rs 57,400 for the 5MP package and Rs 98,400 for the full 4K (8MP) package. The 5MP range runs from Rs 48,500 (2 cameras) to Rs 81,500 (6 cameras), and the 4K range from Rs 75,400 (2 cameras) to Rs 155,500 (8 cameras). The final price is confirmed after a site survey, because cable length and installation requirements differ for every property."),
   ("What is included in a CCTV package?", "Cameras, a compatible DVR or NVR recorder, a hard disk sized to your retention period, cabling, professional installation and mobile viewing setup. The exact list is in your package proposal."),
   ("Which package is best for a home?", "For most homes, a 2MP or 4MP package with 4 cameras covers the main gate, driveway and entrances. Larger houses usually need 6 or 8 cameras. The calculator can help you decide."),
@@ -640,7 +640,7 @@ def blog_post(slug, title, desc, h1, date, body_html):
     inner = f"""<p style="color:#526174">Published {date} &middot; SmartShield Security, Lahore</p>
 <p class="lead">{desc}</p>
 {body_html}
-<p style="margin-top:24px">Need help choosing? Use the <a href="../../calculator/index.html">Smart Calculator</a> for a preliminary estimate, or contact SmartShield Security on <a href="tel:+923059502580">03059502580</a> / <a href="https://wa.me/923059502580" target="_blank" rel="noopener">WhatsApp</a>.</p>
+<p style="margin-top:24px">Need help choosing? Use the <a href="../../calculator/index.html">Smart Calculator</a> for a preliminary estimate, or contact SmartShield Security on <a href="tel:+923126137753">03126137753</a> / <a href="https://wa.me/923126137753" target="_blank" rel="noopener">WhatsApp</a>.</p>
 <p><a href="../../blog/index.html">&larr; Back to all guides</a></p>"""
     inner += related_block(BLOG_RELATED.get(slug, DEFAULT_RELATED))
     extra = ""
